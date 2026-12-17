@@ -67,7 +67,7 @@ The **OSINT & Intelligence Analysis** market is estimated at **$15–25B globall
 
 ## 🛠️ Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Sherlock](https://github.com/sherlock-project/sherlock)** [![Stars](https://img.shields.io/github/stars/sherlock-project/sherlock?style=social)](https://github.com/sherlock-project/sherlock/stargazers) | 123,220 ⭐ | Hunt down social media accounts by username across 300+ sites. The go-to username enumeration tool. |
 | **[Maigret](https://github.com/soxoj/maigret)** [![Stars](https://img.shields.io/github/stars/soxoj/maigret?style=social)](https://github.com/soxoj/maigret/stargazers) | 42,020 ⭐ | Powerful OSINT framework for username enumeration across 3,000+ sites with HTML/PDF/JSON reports. |
@@ -92,14 +92,14 @@ The **OSINT & Intelligence Analysis** market is estimated at **$15–25B globall
 | **[Estorides](https://github.com/grisuno/estorides)** [![Stars](https://img.shields.io/github/stars/grisuno/estorides?style=social)](https://github.com/grisuno/estorides/stargazers) | 131 ⭐ | **🔍 OSINT Aggregator & Correlation Engine** — 99+ free sources, entity resolution, STIX/MISP/GraphML export, multi-LLM analyst, OFAC cross-check. |
 | **[OSINT Nexus](https://github.com/rjaada/OSINT-NEXUS)** [![Stars](https://img.shields.io/github/stars/rjaada/OSINT-NEXUS?style=social)](https://github.com/rjaada/OSINT-NEXUS/stargazers) | 3 ⭐ | **📡 Multi-Source Intelligence Fusion** — Real-time conflict zone monitoring: news, Telegram, flight/maritime/satellite data, Bayesian confidence scoring. |
 
-> **Table sorted by GitHub Stars — Descending**  
-> 🔗 Star badges link directly to each repo's stargazers page
+> **Table sorted by GitHub_Stars — Descending**  
+> 🔗 Stars_Badges link directly to each repo's stargazers page
 
 ---
 
 ### 💎 Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Clearfront](https://github.com/clearfront/clearfront)** [![Stars](https://img.shields.io/github/stars/clearfront/clearfront?style=social)](https://github.com/clearfront/clearfront/stargazers) | ~1,000+ ⭐ | Open-source AI intelligence on digital footprint (MIT). Email/username/domain/IP/name → calibrated report with evidence graph. Runs locally with your API keys. MCP server for Claude. Supports Sherlock, Maigret, Holehe, PhoneInfoga, VT, Censys, GreyNoise. |
 | **[ASM (Actually Safe Multitool)](https://github.com/ActuallySafeMultitool/ASM)** [![Stars](https://img.shields.io/github/stars/ActuallySafeMultitool/ASM?style=social)](https://github.com/ActuallySafeMultitool/ASM/stargazers) | ~500+ ⭐ | Ethical OSINT toolkit (MIT) with 60+ functions: network recon, username enum (100+ platforms), breach analysis (HIBP), dark web search, threat feeds, metadata extraction, image reverse search, **Maltego-style link analysis**. |
@@ -126,7 +126,7 @@ The **OSINT & Intelligence Analysis** market is estimated at **$15–25B globall
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, pricing/free tier (SaaS), or stars (OSS)
+3. **Include**: name, link, 1–2 sentence description, pricing/free tier (SaaS), or GitHub_Stars (OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
